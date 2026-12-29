@@ -1,7 +1,7 @@
 # Mangalore Weather App
 
 ## Project Description
-A simple terminal-based Python application that connects to a public weather API, fetches real-time weather data for Mangalore (`12.9172, 74.8560`), processes the JSON response, and displays the current time (IST), temperature, wind speed, and wind direction in the terminal.
+I built a simple terminal-based Python application that connects to a public weather API, fetches real-time weather data for Mangalore (`12.9172, 74.8560`), processes the JSON response, and displays the current time (IST), temperature, wind speed, and wind direction in the terminal.
 
 ## API Name and Endpoint Used
 - **API Name:** Open-Meteo Forecast API (no API key required)
